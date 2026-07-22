@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Tools"
+  short_description: "Build reliable Obsidian notes, Bases, and Canvas files"
+  default_prompt: "Use $obsidian-tools to organize these notes with correct Obsidian links and metadata."
