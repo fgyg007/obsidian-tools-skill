@@ -1,6 +1,6 @@
 ---
 name: obsidian-tools
-description: Create, edit, and validate Obsidian vault content, including Obsidian Flavored Markdown, wikilinks, embeds, properties, Bases (.base), Canvas (.canvas), attachments, and internal-link integrity. Use when Codex works inside an Obsidian vault, converts notes into Obsidian-native formats, creates database-like views or canvases, or checks links and attachments. Do not use this skill to decide project-document authority or reorganize an entire knowledge system; pair it with organize-project-knowledge for that work.
+description: "Create, edit, and validate Obsidian Markdown, properties, Bases, Canvas, links, and attachments. Use for vault content; project-wide documentation governance belongs to organize-project-knowledge."
 ---
 
 # Obsidian Tools
@@ -9,7 +9,7 @@ Operate on Obsidian files without breaking vault conventions, links, or attachme
 
 ## Establish the Vault Context
 
-1. Locate the vault root and read its navigation or inbox instructions before writing.
+1. Locate the vault root. Read its navigation or inbox instructions when needed to resolve the target, authority, or naming conventions.
 2. Inspect neighboring notes to preserve naming, properties, tags, language, and attachment conventions.
 3. Determine whether the request is read-only, a narrow edit, or a broader reorganization.
 4. For broad authority, lifecycle, archive, or duplicate decisions, also use `organize-project-knowledge` and let it own those decisions.
@@ -35,7 +35,7 @@ Operate on Obsidian files without breaking vault conventions, links, or attachme
 
 ## Edit Safely
 
-1. Read the complete target file before changing it.
+1. Read the target content and enough surrounding structure to edit safely. Read the full file for broad rewrites or when its structure requires it.
 2. Search for inbound references before renaming or moving a note, heading, attachment, Base, or Canvas.
 3. Update affected links within the authorized scope.
 4. Preserve unrelated frontmatter keys and user formatting.
